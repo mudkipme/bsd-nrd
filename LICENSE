@@ -1,0 +1,503 @@
+BSD-NRD License, Version 1.0
+=============================
+
+SPDX-License-Identifier: LicenseRef-BSD-NRD-1.0
+
+Copyright (c) 2026 <COPYRIGHT HOLDER>. All rights reserved.
+
+IMPORTANT: This is a source-available license, not an open source license. It is
+not approved by the Open Source Initiative and does not comply with the Open
+Source Definition. It is the BSD 3-Clause License with additional conditions set
+out in Part II.
+
+This License has two Parts and is read as a single instrument:
+
+  Part I  - The BSD 3-Clause License, with the addition of condition (4).
+  Part II - The No Regional Discrimination Terms ("NRD Terms"): definitions,
+            conditions, safe harbours, termination, and Appendices A-D.
+
+If Part II conflicts with Part I, Part II controls. The license identified in
+the copyright notice on a copy of the Software is the version of this License
+under which that copy is licensed (see Section A.7.9).
+
+
+PART I - BSD 3-CLAUSE LICENSE
+-----------------------------
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+  (1) Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+
+  (2) Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions (which, for the avoidance of doubt,
+      includes Part II, or alternatively the short-form Notice to Licensees in
+      Appendix C) and the following disclaimer in the documentation and/or
+      other materials provided with the distribution.
+
+  (3) Neither the name of the copyright holder nor the names of its
+      contributors may be used to endorse or promote products derived from
+      this software without specific prior written permission.
+
+  (4) The permissions granted by this License (including use, reproduction,
+      modification, and distribution) are conditioned on compliance with
+      Part II (the No Regional Discrimination Terms). Compliance with Part II
+      is a condition of this License, not a mere covenant. A breach of Part II
+      terminates the permissions granted by this License as provided in
+      Section A.6.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+PART II - NO REGIONAL DISCRIMINATION TERMS (NRD TERMS)
+------------------------------------------------------
+
+A.0  PURPOSE
+
+The purpose of this Part II is to condition the permissions in Part I on the
+licensee not engaging in Aggressive Region Gating directed at the Maintainer
+Regions. It is not intended to require anyone to offer a product in any
+particular Region, to prevent anyone from complying with applicable law, or to
+prevent anyone from declining to serve a person by reference to the IP address
+of that person's connection or the jurisdiction of their payment instrument.
+
+This License is identity-neutral: the provisions of this Part II apply to any
+Operator or other person by reference to what that Operator or person does, and
+not by reference to its name, jurisdiction, or reputation.
+
+A.1  DEFINITIONS
+
+A.1.1  "Affiliate" means, with respect to an entity, any other entity that
+controls, is controlled by, or is under common control with that entity,
+including any subsidiary, parent, sister company, joint venture, branch,
+partner, reseller, distributor, or agent. "Control" means direct or indirect
+ownership or direction of more than 50% of the voting interest or of the
+management of an entity.
+
+A.1.2  "Aggressive Region Gating" means any act, practice, rule, control,
+configuration, or omission of an Operator that in purpose or effect withholds,
+denies, limits, degrades, delays, terminates, suspends, or refuses access to or
+use of a Product (or of any feature of a Product) for any person or entity on
+the ground that the person or entity is, was, or may be in, from, or associated
+with a Maintainer Region (each such act, a "Region Measure"), where any of the
+following is true:
+
+  (a) the Region Measure is determined in whole or in part by a Regional
+      Identifier other than a Permitted Identifier;
+
+  (b) the Region Measure is not based solely on a Permitted Identifier and
+      cannot be avoided or resolved by the affected person by placing their
+      connection in a Supported Region and using a payment instrument issued by
+      a financial institution in a Supported Region - for example, because the
+      measure is tied to a persistent attribute of the person, account, or
+      device, or because the measure continues to apply after the Regional
+      Identifiers associated with that person or account indicate a Supported
+      Region; or
+
+  (c) the Region Measure is applied on the basis of an inference, score,
+      heuristic, or suspicion (including one produced by a model, or by the
+      Operator's own assessment of a person's intent, identity, or nationality)
+      rather than in reliance on a Permitted Identifier, or is applied in a
+      manner that is not disclosed to the affected person and that the affected
+      person has no practical means to verify or to challenge.
+
+A Region Measure enforced by automated means is not for that reason alone
+Aggressive Region Gating, and a Region Measure is not saved from being
+Aggressive Region Gating by the Operator's characterization of it.
+
+A.1.3  "Employee" means any officer, director, employee, contractor, consultant,
+agent, secondee, or other individual engaged to provide services to or on
+behalf of an entity, whether or not employed directly.
+
+A.1.4  "End User" means an individual who uses or accesses a Product for their
+own purposes and not as, or on behalf of, the Operator, a distributor, or a
+reseller of that Product.
+
+A.1.5  "Maintainer" means the copyright holder or copyright holders identified
+in the copyright notice on the Software, and any person designated as a
+Maintainer by those holders. "Maintainer Region" means each Region listed in
+Appendix A (Maintainer Regions), being the Regions of residence, birth, or
+nationality of the Maintainers as recorded there.
+
+A.1.6  "Operator" means the person or entity that offers, operates, distributes,
+or makes available a Product, including as a hosted or managed service.
+
+A.1.7  "Permitted Identifier" means only:
+
+  (a) the IP address from which a request or connection is made, considered at
+      the time of that request or connection; and
+
+  (b) the jurisdiction of the financial institution that issued a payment
+      instrument used to pay for a Product (including the basis for a Bank
+      Identification Number), considered at the time of payment or of a
+      payment-related verification - and used only to determine whether a
+      payment instrument from a Supported Region is available; and
+
+  (c) the country calling code of a phone number supplied by the user,
+      considered at the time the phone number is supplied or verified - used
+      only to decide whether to accept that phone number, signup, or
+      verification.
+
+A.1.8  "Product" means any software, website, application, API, service,
+model, hosted or managed offering, hardware, or other good or service that
+includes, incorporates, links against, is built on, is distributed with, or is
+derived from the Software, or that is offered using the Software. "Main
+Product" means a Product that is a principal product or service of its
+Operator, that is a material part of the Operator's business, that generates a
+substantial part of the Operator's revenue, or that is the Operator's primary
+means of delivering its core service.
+
+A.1.9  "Region" means a country, territory, or other political or
+administrative jurisdiction or subdivision.
+
+A.1.10  "Regional Identifier" means any information that indicates, directly or
+indirectly, the location, origin, nationality, residence, or identity of a
+user, account, device, or connection, including: IP address; time zone, clock,
+or locale; language; SIM, IMSI, MCC, MNC, or other subscriber or network
+identifier; cell tower or cell ID or other network-derived location; GPS or
+other device-sensed location; device hardware, firmware, or region settings;
+app-store Region; phone number or its country calling code; postal or
+declared address; national identification, tax, or residence document;
+citizenship; travel, connection, or payment history; payment instrument;
+corporate or personal affiliation; name; email domain; and any value derived
+from or inferred from any of the foregoing.
+
+A.1.11  "Related Use" means, in relation to an Employee of a Restricted Entity,
+any exercise of the permissions in Part I in the scope of that employment or
+otherwise for the benefit of that Restricted Entity.
+
+A.1.12  "Restricted Entity" means an entity that engages in Aggressive Region
+Gating directed at any Maintainer Region in respect of any of its Products or
+services, whether or not those Products or services use the Software.
+
+A.1.13  "Supported Region" means a Region in which an Operator offers,
+markets, or supports a Product, as determined by that Operator; and "Unsupported
+Region" means a Region in which it does not.
+
+A.1.14  "You" means the individual or entity exercising the permissions granted
+by this License, and includes any entity that You control or that controls You,
+and any entity acting on Your behalf.
+
+A.2  CONDITION: NO AGGRESSIVE REGION GATING
+
+A.2.1  It is a condition of this License that You do not, and do not direct,
+authorize, or knowingly enable any Operator, Affiliate, or third party acting
+on Your behalf to, in connection with the Software:
+
+  (a) use, offer, distribute, or operate the Software in or as part of a
+      Product that engages in Aggressive Region Gating directed at any
+      Maintainer Region;
+
+  (b) use, offer, distribute, or operate the Software in or as part of a Main
+      Product of a Restricted Entity; or
+
+  (c) use the Software to design, build, train, improve, or operate any
+      product, tool, model, data set, or service whose purpose or design
+      includes Aggressive Region Gating.
+
+A.2.2  The following are non-exhaustive examples of conduct that is Aggressive
+Region Gating. Using any of the following as, or as part of, a Region Measure:
+
+  (a) regional identifiers other than Permitted Identifiers, including time
+      zone or clock, locale, language, SIM or subscriber identifier, cell
+      tower or network identifier, GPS or device-sensed location, device or
+      firmware region settings, app-store Region, national identity or
+      residence document, travel or connection history, name, or email domain;
+
+  (b) harvesting, collecting, storing, inferring, or retaining user
+      environment information for regional profiling for the purpose of
+      enforcing a Region Measure, including cell tower information, time zone,
+      clock, locale, or device identifiers;
+
+  (c) continuing, renewing, escalating, or re-applying a ban, suspension, or
+      restriction on an account, or on any person, after the Permitted
+      Identifiers associated with that account or person indicate a Supported
+      Region - for example, where the person has changed their IP address to
+      one in a Supported Region or has begun using a payment instrument issued
+      in a Supported Region;
+
+  (d) treating the use of a VPN, proxy, relay, Tor, roaming connection, or a
+      payment instrument issued in a Supported Region as evidence of evasion
+      for the purpose of a Region Measure; or
+
+  (e) imposing a Region Measure on an Affiliate of an entity, or on a person
+      accessing a Product through an Affiliate, where that Affiliate is itself
+      organized, resident, or operating in a Supported Region, merely by
+      reason of its affiliation.
+
+A.2.3  A breach of this Section A.2 is a breach of a condition of this
+License, not a mere covenant. The permissions granted in Part I are granted
+only as conditioned by this Part II.
+
+A.3  CONDUCT THAT DOES NOT BREACH THIS PART II (SAFE HARBOURS)
+
+A.3.1  None of the following is, by itself, Aggressive Region Gating or a
+breach of this Part II:
+
+  (a) Geographic scope of offering. You are not required to offer, support,
+      market, sell, ship, or make available the Software or any Product in any
+      Region. You may omit one or more Maintainer Regions (or all of them)
+      from the Regions in which You offer a Product. Simply omitting a Region,
+      or not offering a Product there, is not Aggressive Region Gating.
+
+  (b) Permitted Identifiers. A Region Measure that relies solely on one or
+      more Permitted Identifiers, applied as provided in Section A.1.7 - for
+      example, connection- or edge-level IP filtering, restricting paid or
+      verified access to payment instruments issued in a Supported Region, and
+      rejecting a signup or a phone verification whose phone number has the
+      country calling code of an Unsupported Region - is not Aggressive Region
+      Gating, provided the measure does not fall within Section A.2.2(c) or
+      (d).
+
+  (c) Declining to contract, and termination for cause. You may decline to
+      enter into or renew a contract, and may refuse, suspend, or terminate
+      service, for any reason other than a prohibited Region Measure,
+      including for fraud, abuse, security, payment failure, or breach of
+      Your terms, provided the measure is directed at the conduct and is
+      applied without regard to any Maintainer Region as such.
+
+  (d) Legal and safety compliance. A measure taken to comply with applicable
+      law, regulation, court or regulatory order, sanctions or export
+      controls, payment-network rules, or to prevent fraud, abuse, or a
+      security incident, is not Aggressive Region Gating, provided the
+      measure is no broader than reasonably necessary and is applied on the
+      basis of the legal or safety requirement rather than on the basis of
+      Region as such.
+
+  (e) Analytics for other purposes. Collecting or using telemetry, analytics,
+      or security information for purposes that are not a Region Measure is
+      not a breach of this Part II, provided the information is not used to
+      determine a Region Measure.
+
+  (f) No obligation to serve or to facilitate access. Nothing in this License
+      obliges You to sell or provide a Product to any particular person or in
+      any particular Region, or to permit or facilitate circumvention of any
+      other party's restrictions; this does not relieve You of Section A.2 in
+      respect of Your own measures.
+
+A.4  END USERS AND EMPLOYEES
+
+A.4.1  The conditions and restrictions in this Part II apply to You as a
+licensee of the Software and to Operators and distributors, and not to End
+Users. Nothing in this License restricts an End User's access to or use of a
+Product, and no End User breaches this License merely by using a Product.
+
+A.4.2  An individual who is a customer, subscriber, or user of a Product of a
+Restricted Entity, or of a Product that engages in Aggressive Region Gating, is
+supported and does not by that reason alone breach this License or lose any
+rights under it - unless that individual is an Employee of that Restricted
+Entity and engages in Related Use. Related Use by an Employee is a breach of
+this License.
+
+A.4.3  A person's Region does not affect the operation of this Section A.4.
+
+A.5  ONE-SIDED RESTRICTION BY A MAINTAINER REGION
+
+A.5.1  If a Region listed in Appendix A imposes (by law, regulation, order, or
+a network-level block or equivalent measure attributable to that Region) a
+restriction that prevents, prohibits, or materially impedes the offering of a
+Product in that Region or access to a Product from that Region, then, for so
+long as the restriction is in effect, and solely with respect to that Product
+and that Region, the prohibition in Section A.2.1(a) does not apply to You to
+the extent that:
+
+  (a) the measure in question is a response to that restriction; and
+
+  (b) the measure is no broader than necessary to comply with, avoid liability
+      under, or give effect to that restriction.
+
+A.5.2  The relief in Section A.5.1 does not extend to any other Region, any
+other Product, or any other provision of this License, and it ends when the
+restriction ceases to be in effect. The burden of establishing the relief is
+on the licensee relying on it, and that licensee must identify the restriction
+relied on if requested in writing by a Maintainer.
+
+A.6  TERM, BREACH, AND REINSTATEMENT
+
+A.6.1  Any breach of this Part II by You, or by an Affiliate or Operator
+acting at Your direction or with Your knowing assistance in connection with
+Your use of the Software, terminates the permissions granted to You under this
+License automatically and without notice.
+
+A.6.2  If You cure the breach, and the breach is Your first breach of this
+License, and You notify the Maintainers in writing within 30 days after You
+first become aware of the breach, then Your permissions are reinstated
+prospectively, effective on the date the Maintainers receive that notice.
+Reinstatement is not available for a willful and continuing breach or for a
+repeat breach. Reinstatement does not affect any liability for the period
+before it, or any rights of the Maintainers in respect of that period.
+
+A.6.3  On termination, Sections A.1 (Definitions), A.7 (Miscellaneous), and the
+disclaimer and limitation of liability in Part I survive.
+
+A.7  MISCELLANEOUS
+
+A.7.1  Order of precedence. If Part II conflicts with Part I, Part II
+controls.
+
+A.7.2  No trademark rights. This License grants no right to use any name, logo,
+or trademark of a Maintainer, except as required by Section (2) of Part I and
+by fair use.
+
+A.7.3  No patent grant beyond that necessarily implied. No patent rights are
+granted except such as are necessarily implied by the permissions expressly
+granted in Part I, as conditioned by this Part II.
+
+A.7.4  Severability. If any provision of this Part II is held unenforceable or
+invalid, that provision is modified to the minimum extent necessary to make it
+enforceable, or if it cannot be so modified, severed, and the remainder of
+this License continues in effect. If a provision of Section A.2 is severed or
+modified, the permissions granted in Part I remain conditioned on the
+remainder of Section A.2.
+
+A.7.5  No waiver. A failure by a Maintainer to enforce any provision is not a
+waiver of that provision or of any other provision.
+
+A.7.6  Third-party beneficiaries. Each Maintainer is an intended beneficiary
+of this Part II and may enforce it.
+
+A.7.7  Interpretation. Headings are for convenience only. "Including" means
+"including without limitation". "Or" is not exclusive. A reference to a law
+includes its regulations and any successor. A reference to a Region includes
+its subdivisions where the context requires. The English version of this
+License controls.
+
+A.7.8  Entire agreement; separate agreements. This License is the entire
+agreement between You and the Maintainers regarding the Software, except for
+a separate written agreement signed by a Maintainer that expressly varies its
+terms (which may include a commercial license, exception, or waiver).
+
+A.7.9  Versions. This is Version 1.0 of the BSD-NRD License. The Maintainers
+may publish later versions for new releases. Each copy of the Software is
+licensed under the version of this License that accompanies it, and You may
+not elect to be governed by a different version.
+
+A.7.10  Source-available, not open source. This License is a source-available
+license. It is not an open source license and does not comply with the Open
+Source Definition.
+
+
+APPENDIX A - MAINTAINER REGIONS
+
+(Complete one row for each Region that is the residence, birth, or nationality
+of any Maintainer. Where a Maintainer holds more than one nationality, was born
+elsewhere, or resides elsewhere, list every such Region.)
+
+  Region            Basis (residence / birth / nationality)     Notes
+  ----------------  ------------------------------------------  -----
+  Mainland China    residence, birth, nationality
+  Hong Kong         residence, birth, nationality
+  Macao             residence, birth, nationality
+  [ ... ]
+
+This Appendix forms part of the definitions in Section A.1.5. Removing a Region
+from this Appendix does not remove it from any other Appendix.
+
+
+APPENDIX B - HOW TO APPLY THIS LICENSE
+
+Include the following notice in each source file, and in any documentation
+distributed with the Software:
+
+  SPDX-License-Identifier: LicenseRef-BSD-NRD-1.0
+  Copyright (c) 2026 <COPYRIGHT HOLDER>.
+  Licensed under the BSD-NRD License, Version 1.0. See LICENSE: Part I is the
+  BSD 3-Clause License; Part II is the No Regional Discrimination Terms
+  (conditions on use).
+
+The LICENSE file distributed with the Software must contain Part I, Part II,
+and Appendix A (Maintainer Regions) completed.
+
+
+APPENDIX C - SHORT-FORM NOTICE TO LICENSEES
+
+(Use in place of reproducing Part II in binary distributions and other
+materials, as permitted by Section (2) of Part I.)
+
+  This product includes software licensed under the BSD-NRD License, Version
+  1.0 (BSD 3-Clause with No Regional Discrimination Terms). Copying,
+  modification, and distribution are permitted subject to the conditions of
+  that License, including the condition in Part II, Section A.2, that the
+  software not be used in or as part of a Product that engages in Aggressive
+  Region Gating directed at any Maintainer Region (as defined in, and subject
+  to the safe harbours of, Part II). Full text and Maintainer Regions:
+  <REPOSITORY URL>/LICENSE.
+
+
+APPENDIX D - NON-BINDING INTERPRETATION NOTES AND FAQ
+
+This Appendix is provided for convenience and reflects the Maintainers'
+intent. It is not part of the operative terms. If it conflicts with Part I or
+Part II, the operative text controls.
+
+D.1  Regions are examples. The examples below assume Appendix A lists Mainland
+China, Hong Kong, and Macao as Maintainer Regions. They are illustrative and do
+not limit Section A.2 or the safe harbours in Section A.3.
+
+D.2  Omitting Regions is permitted (see Section A.3.1(a)). A provider that
+does not offer its Product in a Maintainer Region at all, and otherwise offers
+the Product worldwide, is not engaging in Aggressive Region Gating. Omitting
+Mainland China from a list of supported Regions is not, without more, a
+breach.
+
+D.3  IP-only filtering is permitted (see Section A.3.1(b)). A provider that
+lists Hong Kong and Macao as supported Regions, does not offer its Product in
+Mainland China, and restricts access only by the IP address of the connection,
+is not engaging in Aggressive Region Gating. A provider that has no regional
+restrictions at all is not engaging in Aggressive Region Gating either.
+Rejecting a signup, or a phone verification, because the country calling code
+of the phone number the user supplied is that of an Unsupported Region is also
+permitted, provided the code is taken from the number the user supplied and is
+used only at that point (see Sections A.1.7(c) and A.3.1(b)).
+
+D.4  Conduct that goes beyond the Permitted Identifiers is not permitted. A
+provider is engaging in Aggressive Region Gating if it, for example: decides
+whether a user is in Mainland China by the time zone of the browser or the
+device; reads the SIM, subscriber, or network identifier from the phone
+instead of taking the number the user supplied; keeps an account-level flag
+set once the account ever connected from a Mainland China IP address and
+never clears it, even after the user connects from Singapore and pays with a
+card issued in Singapore; or suspends an account because the user appeared to
+be using a VPN. A provider that keeps a user out after that user's connection
+and payment instrument are in a supported Region is the clearest case of
+Section A.1.2(b).
+
+D.5  Opacity is not a defence (see Section A.1.2(c)). This License does not
+require an Operator to publish its criteria. But a Region Measure that is not
+published, that is applied on the basis of suspicion or inference, and that
+the affected person cannot practically verify or challenge, is determined in
+whole or in part by a Regional Identifier that is not a Permitted Identifier,
+and so is Aggressive Region Gating if it is directed at a Maintainer Region.
+
+D.6  Affiliation (see Section A.2.2(e)). Blocking a United States-incorporated
+company that is a subsidiary of a Mainland China company, or a person
+accessing a Product through that subsidiary, merely because of the
+affiliation, is Aggressive Region Gating.
+
+D.7  One-sided restrictions (see Section A.5). If a Region listed in Appendix A
+prohibits the offering of a Product in that Region, or for reasons attributable
+to that Region the Product cannot be reached from that Region, the Operator
+may cease to offer or serve that Product in that Region without breaching
+Section A.2. The relief is confined to that Product and that Region, and lasts
+only while the restriction is in effect.
+
+D.8  The License is identity-neutral (see Section A.0). Whether an entity is a
+Restricted Entity is determined by what it does, not by its name,
+jurisdiction, or reputation. The Maintainers have chosen not to name any
+entity in the operative terms.
+
+D.9  Users are not the target (see Section A.4). The License conditions the
+permissions it grants; it does not police users of other people's products. A
+user of a Product that engages in Aggressive Region Gating is not in breach
+unless that user is an Employee of the Restricted Entity engaging in Related
+Use.
