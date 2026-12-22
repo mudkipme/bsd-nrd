@@ -1,7 +1,7 @@
-BSD-NRD License, Version 1.0
+BSD-NRD License, Version 1.1
 =============================
 
-SPDX-License-Identifier: LicenseRef-BSD-NRD-1.0
+SPDX-License-Identifier: LicenseRef-BSD-NRD-1.1
 
 Copyright (c) 2026 <COPYRIGHT HOLDER>. All rights reserved.
 
@@ -146,7 +146,15 @@ A.1.7  "Permitted Identifier" means only:
   (c) the country calling code of a phone number supplied by the user,
       considered at the time the phone number is supplied or verified - used
       only to decide whether to accept that phone number, signup, or
-      verification.
+      verification; and
+
+  (d) the app-store Region from which a Product is downloaded or installed,
+      considered at the time of that download or installation - used only to
+      determine whether the Product is made available for download or
+      installation from that app-store Region. It may not be used to determine
+      access to, or continued use of, the Product after download or
+      installation, including at first launch, during runtime initialization,
+      or by checking the currently logged-in app-store Region.
 
 A.1.8  "Product" means any software, website, application, API, service,
 model, hosted or managed offering, hardware, or other good or service that
@@ -188,6 +196,10 @@ A.1.14  "You" means the individual or entity exercising the permissions granted
 by this License, and includes any entity that You control or that controls You,
 and any entity acting on Your behalf.
 
+A.1.15  "App-store Region" means the Region of an app store or storefront
+through which an application or Product is made available, downloaded, or
+installed.
+
 A.2  CONDITION: NO AGGRESSIVE REGION GATING
 
 A.2.1  It is a condition of this License that You do not, and do not direct,
@@ -211,8 +223,9 @@ Region Gating. Using any of the following as, or as part of, a Region Measure:
   (a) regional identifiers other than Permitted Identifiers, including time
       zone or clock, locale, language, SIM or subscriber identifier, cell
       tower or network identifier, GPS or device-sensed location, device or
-      firmware region settings, app-store Region, national identity or
-      residence document, travel or connection history, name, or email domain;
+      firmware region settings, app-store Region other than as permitted by
+      Section A.1.7(d), national identity or residence document, travel or
+      connection history, name, or email domain;
 
   (b) harvesting, collecting, storing, inferring, or retaining user
       environment information for regional profiling for the purpose of
@@ -253,11 +266,12 @@ breach of this Part II:
   (b) Permitted Identifiers. A Region Measure that relies solely on one or
       more Permitted Identifiers, applied as provided in Section A.1.7 - for
       example, connection- or edge-level IP filtering, restricting paid or
-      verified access to payment instruments issued in a Supported Region, and
-      rejecting a signup or a phone verification whose phone number has the
-      country calling code of an Unsupported Region - is not Aggressive Region
-      Gating, provided the measure does not fall within Section A.2.2(c) or
-      (d).
+      verified access to payment instruments issued in a Supported Region,
+      restricting the availability of an app for download in a given app-store
+      Region at the time of download (see Section A.1.7(d)), and rejecting a
+      signup or a phone verification whose phone number has the country calling
+      code of an Unsupported Region - is not Aggressive Region Gating, provided
+      the measure does not fall within Section A.2.2(c) or (d).
 
   (c) Declining to contract, and termination for cause. You may decline to
       enter into or renew a contract, and may refuse, suspend, or terminate
@@ -377,7 +391,7 @@ agreement between You and the Maintainers regarding the Software, except for
 a separate written agreement signed by a Maintainer that expressly varies its
 terms (which may include a commercial license, exception, or waiver).
 
-A.7.9  Versions. This is Version 1.0 of the BSD-NRD License. The Maintainers
+A.7.9  Versions. This is Version 1.1 of the BSD-NRD License. The Maintainers
 may publish later versions for new releases. Each copy of the Software is
 licensed under the version of this License that accompanies it, and You may
 not elect to be governed by a different version.
@@ -409,9 +423,9 @@ APPENDIX B - HOW TO APPLY THIS LICENSE
 Include the following notice in each source file, and in any documentation
 distributed with the Software:
 
-  SPDX-License-Identifier: LicenseRef-BSD-NRD-1.0
+  SPDX-License-Identifier: LicenseRef-BSD-NRD-1.1
   Copyright (c) 2026 <COPYRIGHT HOLDER>.
-  Licensed under the BSD-NRD License, Version 1.0. See LICENSE: Part I is the
+  Licensed under the BSD-NRD License, Version 1.1. See LICENSE: Part I is the
   BSD 3-Clause License; Part II is the No Regional Discrimination Terms
   (conditions on use).
 
@@ -425,7 +439,7 @@ APPENDIX C - SHORT-FORM NOTICE TO LICENSEES
 materials, as permitted by Section (2) of Part I.)
 
   This product includes software licensed under the BSD-NRD License, Version
-  1.0 (BSD 3-Clause with No Regional Discrimination Terms). Copying,
+  1.1 (BSD 3-Clause with No Regional Discrimination Terms). Copying,
   modification, and distribution are permitted subject to the conditions of
   that License, including the condition in Part II, Section A.2, that the
   software not be used in or as part of a Product that engages in Aggressive
@@ -458,7 +472,10 @@ restrictions at all is not engaging in Aggressive Region Gating either.
 Rejecting a signup, or a phone verification, because the country calling code
 of the phone number the user supplied is that of an Unsupported Region is also
 permitted, provided the code is taken from the number the user supplied and is
-used only at that point (see Sections A.1.7(c) and A.3.1(b)).
+used only at that point (see Sections A.1.7(c) and A.3.1(b)). Likewise,
+restricting whether an app is available for download in a given app-store
+Region, based on that app-store Region at the time of download, is permitted
+(see Section A.1.7(d)).
 
 D.4  Conduct that goes beyond the Permitted Identifiers is not permitted. A
 provider is engaging in Aggressive Region Gating if it, for example: decides
@@ -470,7 +487,13 @@ never clears it, even after the user connects from Singapore and pays with a
 card issued in Singapore; or suspends an account because the user appeared to
 be using a VPN. A provider that keeps a user out after that user's connection
 and payment instrument are in a supported Region is the clearest case of
-Section A.1.2(b).
+Section A.1.2(b). Similarly, while the app-store Region from which an app was
+downloaded may be used to decide whether to make the app available for download
+there, an app that checks the currently logged-in app-store Region after
+download - including at first launch or runtime initialization - and refuses
+access on that basis is using an app-store Region other than as permitted by
+Section A.1.7(d), and so is Aggressive Region Gating if directed at a
+Maintainer Region.
 
 D.5  Opacity is not a defence (see Section A.1.2(c)). This License does not
 require an Operator to publish its criteria. But a Region Measure that is not

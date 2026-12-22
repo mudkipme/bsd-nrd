@@ -1,4 +1,4 @@
-# BSD-NRD 1.0 — BSD 3-Clause with No Regional Discrimination
+# BSD-NRD 1.1 — BSD 3-Clause with No Regional Discrimination
 
 `BSD-NRD` is the BSD 3-Clause License plus one extra condition: you may not use
 the code in a product that aggressively gates access from the maintainer's
@@ -13,7 +13,9 @@ by:
 - the IP address of the request;
 - the jurisdiction of the payment instrument (card BIN / issuing bank);
 - the country calling code of a phone number the user supplies, at the moment
-  they supply or verify it.
+  they supply or verify it;
+- the app-store region from which an app is downloaded, at the moment of
+  download only — not afterward, including at first launch or after login.
 
 BSD-NRD prohibits aggressive regional discrimination — it does not require or
 encourage any kind of regional restriction.
@@ -44,8 +46,8 @@ same practice, not just one today.
    A** (list the Regions of your residence, birth, and nationality).
 2. Put this header in each source file:
    ```
-   SPDX-License-Identifier: LicenseRef-BSD-NRD-1.0
-   Copyright (c) 2026 <You>. Licensed under the BSD-NRD License, Version 1.0
+   SPDX-License-Identifier: LicenseRef-BSD-NRD-1.1
+   Copyright (c) 2026 <You>. Licensed under the BSD-NRD License, Version 1.1
    (see LICENSE: Part I BSD 3-Clause; Part II No Regional Discrimination Terms).
    ```
 3. Binary distributions: include Appendix C's short-form notice instead of the

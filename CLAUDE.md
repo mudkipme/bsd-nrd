@@ -1,7 +1,7 @@
 # CLAUDE.md — what BSD-NRD is
 
-A compact brief on the BSD-NRD License 1.0 for developers and AI agents who
-just encountered the `LicenseRef-BSD-NRD-1.0` header or the `LICENSE` file in a
+A compact brief on the BSD-NRD License 1.1 for developers and AI agents who
+just encountered the `LicenseRef-BSD-NRD-1.1` header or the `LICENSE` file in a
 repository. Full text: `LICENSE`.
 
 ## What it is
@@ -21,11 +21,17 @@ You may gate access by region **only** using:
 1. the IP address of the request;
 2. the jurisdiction of the payment instrument (card BIN / issuing bank);
 3. the country calling code of a phone number the user supplies, at the moment
-   they supply or verify it.
+   they supply or verify it;
+4. the app-store region from which an app is downloaded, at the moment of
+   download or installation only — not after download, including at first
+   launch, runtime initialization, or by checking the currently logged-in
+   app-store region.
 
 Not allowed, against Appendix A regions: time zone, clock, locale, language,
-SIM/IMSI/MCC/MNC, cell tower, GPS, device/firmware region, app-store region,
-name, email domain, address, ID documents, travel/payment history; collecting
+SIM/IMSI/MCC/MNC, cell tower, GPS, device/firmware region, app-store region
+after download (including first-launch/runtime checks or checking the current
+logged-in app-store region), name, email domain, address, ID documents,
+travel/payment history; collecting
 environment data to profile region; account bans that persist after the user's
 IP **and** payment instrument are from a supported region; treating VPN/proxy
 use as evidence of evasion; blocking a supported-region affiliate of an
@@ -37,9 +43,9 @@ for gating. End users are never in breach — only an operator that uses the cod
 
 ## If you are asked about, or asked to work on a BSD-NRD codebase
 
-- Implementing region gating? Use only the three signals above; keep it
+- Implementing region gating? Use only the four signals above; keep it
   explainable and recomputable; don't add hidden heuristics or stored flags.
-- New source file? Add `SPDX-License-Identifier: LicenseRef-BSD-NRD-1.0`.
+- New source file? Add `SPDX-License-Identifier: LicenseRef-BSD-NRD-1.1`.
 - Don't edit `LICENSE` or Appendix A unless asked; a change to the terms is a
   new version, not an edit.
 - Aspiring to use the code under a different license? Only a separately signed
